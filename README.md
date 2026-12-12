@@ -11,3 +11,11 @@ Registration and login with Spring Security. Issues JWTs used by the gateway.
 ```bash
 ./mvnw spring-boot:run
 ```
+
+## Configuration
+
+Set these environment variables before running:
+
+- `DB_PASSWORD`: MySQL password
+- `DB_USERNAME`: MySQL user (defaults to `root`)
+- `JWT_SECRET`: signing key, at least 32 characters (must match the gateway)
